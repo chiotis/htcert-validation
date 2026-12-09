@@ -20,21 +20,27 @@
   },
   {
     "company": "Th. Kazantzidis S.A. - MEDIPAC",
-    "cert_code": "C08 GR027637 2412 Rev.02",
-    "issuance": "2026-03-16",
+    "cert_code": "C08 GR027637 2412 Rev.03",
+    "issuance": "2026-12-03",
     "expiration": "2029-12-19"
   },
   {
     "company": "Th. Kazantzidis S.A. - MEDIPAC",
-    "cert_code": "C07 GR027637 2412 Rev.02",
-    "issuance": "2026-03-16",
+    "cert_code": "C07 GR027637 2412 Rev.03",
+    "issuance": "2026-12-03",
     "expiration": "2029-12-19"
   },
   {
     "company": "Th. Kazantzidis S.A. - MEDIPAC",
-    "cert_code": "C07 GR027637 2603 Rev.00",
-    "issuance": "2026-03-16",
+    "cert_code": "C07 GR027637 2603 Rev.01",
+    "issuance": "2026-12-03",
     "expiration": "2031-03-15"
+  },
+  {
+    "company": "Th. Kazantzidis S.A. - MEDIPAC",
+    "cert_code": "C07 GR027637 2612 Rev00",
+    "issuance": "2026-12-03",
+    "expiration": "2031-12-02"
   },
   {
     "company": "Aurolab",
@@ -215,6 +221,12 @@
     "cert_code": "C07 EG013855 2610 Rev.00",
     "issuance": "2026-10-29",
     "expiration": "2031-10-28"
+  },
+  {
+    "company": "NeuroEquilibrium Diagnostic Systems Pvt. Ltd.",
+    "cert_code": "C08 IN015590 2611 Rev.00",
+    "issuance": "2026-11-20",
+    "expiration": "2031-11-19"
   }
 ]
 }
